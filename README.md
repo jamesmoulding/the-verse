@@ -81,6 +81,7 @@ Open it in a spreadsheet, edit, save as CSV and push. Columns:
 | `gnn_terms` | Optional. A JavaScript regular expression for finding GNN stories about the system, used where the bare name would also match other things (e.g. Prime Minister) |
 | `planet_note` | Where the planet look came from. Not shown on the site |
 | `resource` | The world's Strategic Resource (Industrial, Knowledge and so on), from the faction sheets' yearly tab. Shown on faction pages; leave blank for none |
+| `assets` | Infrastructure at the system, from Stardata's Infrastructure column, simplified ("Repair Yard Damaged (Requires two turns to repair)" becomes "Repair Yard (Damaged)"). Separate items with `; `. Shown under Forces present on the map |
 
 A system's details panel can be linked directly: `/map/#H6` opens Skaro.
 
@@ -171,3 +172,7 @@ repository's **Settings → Pages → Custom domain**, and GoDaddy's DNS holds f
 The workflow takes the address from the Pages settings, so changing domain needs no code change,
 but the QR code in `static/images/qr/` encodes the address and must be regenerated. Old
 `jamesmoulding.github.io/the-verse/` links redirect to the domain automatically.
+
+The map and faction pages show each faction's units at that faction's own latest turn in
+`units.csv`, so a faction whose turn is not yet resolved keeps its last published positions
+and the map notes it ("VC as at Turn 11").
