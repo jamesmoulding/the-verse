@@ -1243,7 +1243,7 @@ function forcesHTML(s) {
   const note = `As at Turn ${turn}.` + (older.length
     ? ` ${older.map(esc).join(", ")} as at Turn ${Math.max(...units.filter((u) => u.turnN < turn).map((u) => u.turnN))}.` : "");
   return `<h3>Forces present</h3><ul class="map-forces">${units.map((u) =>
-    `<li>${unitIconHTML(u)}<span><strong>${esc(u.name)}</strong> <span class="muted">${esc(unitClass(u))} · ${esc(u.faction)}</span></span></li>`
+    `<li>${unitIconHTML(u)}<span><strong>${esc(u.name)}</strong>${u.condition ? ` (${esc(u.condition)})` : ""} <span class="muted">${esc(unitClass(u))} · ${esc(u.faction)}</span></span></li>`
   ).join("")}</ul><p class="muted small">${note}</p>`;
 }
 // Assets: infrastructure at the system, from the assets column of systems.csv (Stardata's

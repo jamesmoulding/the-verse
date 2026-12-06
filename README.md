@@ -176,3 +176,6 @@ but the QR code in `static/images/qr/` encodes the address and must be regenerat
 The map and faction pages show each faction's units at that faction's own latest turn in
 `units.csv`, so a faction whose turn is not yet resolved keeps its last published positions
 and the map notes it ("VC as at Turn 11").
+
+`units.csv` has a `condition` column. `Mothballed` (set when a faction sheet's location reads
+"mothballed") is shown in brackets after the unit's name on the map and the faction page.
