@@ -76,7 +76,7 @@ J18,Snog,IND,SC,0,5.7,10,0,16.0,2,,tundra,M,,,,
 K4,Re'kateera,ASE,PC,1,10.4,10,1,27.0,2,ICB,temperate,K,,,,
 K5,Sigmaris,ASE,SC,0,7.6,6,1,24.0,2,ASI,savannah,F,,,,
 K7,Gosnell,IND,JS,-1,0.7,9,0,19.0,2,UNCI,arid,G,,,,
-K8,Sheridan,PFR,AC,4,33.9,10,1,27.0,2,UNCI,forest,G,,,,Trade Port
+K8,Sheridan,PFR,AC,4,33.9,10,1,27.0,2,UNCI,forest,G,,,,Trade Port; Space Detection Network 1
 K9,Isen,IND,SC,0,0.3,10,3,23.0,2,ZPA,temperate,F,,,,
 K10,,,,,,,,,,,,M,,Star marker on the Turn 9 map with no record,,
 K12,Crashdump,SILK,AC,4,23.3,10,1,28.0,1,ICB,industrial,G,,Renowned nightclubs,Cultural,Repair Yard
@@ -113,7 +113,7 @@ N15,Spideros,SILK,JS,-1,0.7,10,0,17.0,2,SSP,ocean,G,,,,
 O6,New Edinburgh,PFR,AC,4,22.9,10,0,26.0,2,ICB,arid,G,,,Financial,Repair Yard
 O7,Glint,PFR,VR,15,52.5,6,0,16.0,2,ICB,archipelago,K,,,,
 O8,Kinjun,PFR,PC,1,9.3,10,1,19.0,2,ICB,ocean,M,,,,
-O9,Serpentis,PFR,AC,4,35.0,6,0,10.0,2,ICB,temperate,G,,,,Space Detection Network 1
+O9,Serpentis,PFR,AC,4,35.0,6,0,10.0,2,ICB,temperate,G,,,,
 O11,Chakravaat,VCW,JS,-1,0.1,10,0,24.0,2,UNCI,toxic,K,,"Toxic clouds, constant acid monsoons",Exotic,
 O14,Tempest Grove,VCW,AA,6,47.8,8,1,22.0,2,VCW,storm-ocean,F,,"Lush, stormy ocean",,
 O16,Arbok,IND,SC,0,0.6,7,0,18.0,1,,archipelago,G,,,,
