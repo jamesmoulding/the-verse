@@ -110,7 +110,7 @@ toc: true
 
 7.3 Customs screening at the colony or orbital level is conducted continuously. The likelihood of detection increases considerably where the authorities of a system raise its state of alert or impose restrictions upon traffic, albeit at a corresponding cost to trade and information transfer.
 
-7.4 Hunter-killer (HK) programmes, being narrow systems designed to locate and destroy unlicensed intelligences, form a standard component of the cyber-defence arrangements of most states, the Federation among them. The Alarian Imperium is a notable exception, relying instead upon licensed connectivity and upon physical inspection.
+7.4 Hunter-killer (HK) programs, being narrow systems designed to locate and destroy unlicensed intelligences, form a standard component of the cyber-defence arrangements of most states, the Federation among them. The Alarian Imperium is a notable exception, relying instead upon licensed connectivity and upon physical inspection.
 
 7.5 The Harper Isolation Principle remains the decisive safeguard. Wherever critical systems are isolated, an intelligence that has penetrated a network may inflict damage upon commerce and information, but is unlikely to endanger life directly or at scale.
 
@@ -145,7 +145,7 @@ toc: true
 | Harper Isolation Principle | The rule that no system may have continuous network access to life support, reactor control, weapons, navigation or atmospheric management. |
 | Holonet | The collective term for all planetary and system networks, together with the relays by which they are joined. |
 | HSTS relay | A hyperspace communications relay situated beyond the M25 Limit of a system, by which traffic is stored, screened and transmitted to neighbouring systems. |
-| Hunter-killer programme | A narrow system employed by state cyber-defence services for the location and destruction of unlicensed intelligences. |
+| Hunter-killer program | A narrow system employed by state cyber-defence services for the location and destruction of unlicensed intelligences. |
 | Ingress store | That part of a relay in which outgoing traffic is held prior to screening and transmission. |
 | M25 Limit | The edge of a system's gravity well, beyond which hyperspace drives and transmitters may operate, and at which relays and customs are situated. |
 | Mesh network | An informal network formed directly between personal devices in crowds, vehicles or habitats, independently of planetary infrastructure. |
