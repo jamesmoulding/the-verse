@@ -8,7 +8,7 @@ toc: true
 *Soong Institute Mars | Public Briefing Series | Official | For public release*
 
 **Reference:** SI/PB/2602/07  
-**Date:** Star Year 2602  
+**Date:** 2602.341  
 **Prepared for:** Minister for Information and Data Governance, United Terran Federation  
 **Issued by:** Soong Institute, Mars  
 **Release:** Approved for public release
