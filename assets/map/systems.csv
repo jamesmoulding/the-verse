@@ -12,14 +12,14 @@ C7,Reason,LGR,CC,20,54.1,10,0,21.0,2,ICB,jungle,G,(?<!Altars of )\bReason\b,,,Re
 C9,Mankey,IND,UI,0,0,9,0,27.0,2,,arid,K,,Rich arid ecosystem,,
 C10,Kroot,IND,JS,-1,0.4,5,1,20.0,2,ICB,savannah,K,,"Class M, multiple continents of savannah",,
 C11,Edict,SKC,JS,-1,0.1,3,0,11.0,2,NLA,arid,G,,,,
-C12,Ur-Lucent,SKC,SC,0,0.3,8,0,26.0,2,,barren,G,,Faction sheet (appearance only),,Trade Port
+C12,Ur-Lucent,SKC,SC,0,0.3,8,0,26.0,2,,barren,G,,Faction sheet (appearance only),,
 C16,Journey's End,SKC,SC,0,0.9,5,1,18.0,2,TY,forest,K,,,,
 C18,Pendragon,IND,SC,0,1.9,7,0,27.0,2,UNCI,temperate,K,,,,
 C20,Drazi,IND,SC,0,0.3,8,0,20.0,2,,forest,M,,,,
 D2,Durruti,IND,SC,0,2.1,6,2,16.0,2,UNCI,arid,G,,,,
 D4,Consensus,LGR,JS,-1,0.7,7,1,29.0,1,HI,savannah,G,,,,
 D6,Unity,LGR,PC,1,8.8,8,0,21.0,2,ICB,temperate,G,\bUnity colony\b|\bworld of Unity\b,,,
-D13,Epiphany,SKC,RC,10,23.7,4,0,6.0,2,UNCI,archipelago,G,,,,Trade Terminal; Repair Yard
+D13,Epiphany,SKC,RC,10,23.7,4,0,6.0,2,UNCI,archipelago,G,,,,
 D14,First Honesty,SKC,PC,1,6.9,4,0,15.0,2,JKA,temperate,F,,,,
 D17,Harper's Station,IND,PC,1,1.8,11,0,27.0,2,,forest,K,,,,
 E2,Amity Station,LGR,SC,0,2.3,9,0,15.0,1,HI,temperate,K,,,Knowledge,Trade Port (Destroyed)
@@ -29,8 +29,8 @@ E7,Consent,LGR,PC,1,0.3,5,1,26.0,2,ICB,jungle,M,,,,
 E8,T'akshama,ASE,PC,1,10.4,7,0,23.0,2,ICB,jungle,G,,,,
 E9,Sanctuaria,ASE,AC,4,33.9,5,0,27.0,2,ICB,arid,G,,,,
 E11,Tiber,UTF,AC,4,28.4,3,1,9.0,2,ICB,temperate,F,,,,
-E13,Sirx Siricius,SKC,AC,4,13.1,4,0,15.0,2,ICB,temperate,G,,,Financial,
-E14,Sirx Soter,SKC,RC,10,46.4,8,0,9.0,2,IMEX,forest,K,,,Cultural,
+E13,Sirx Siricius,SKC,AC,4,13.1,4,0,15.0,2,ICB,temperate,G,,,Financial,Trade Port
+E14,Sirx Soter,SKC,RC,10,46.4,8,0,9.0,2,IMEX,forest,K,,,Cultural,Trade Terminal; Repair Yard
 E16,Venta,IND,SC,0,3.1,6,1,21.0,2,ICB,savannah,K,,Faction sheet (appearance only),,
 E18,Ladle,AFCO,RC,10,42.2,7,0,22.0,1,UNCI,arid,G,,,,
 F4,Pheervaska,ASE,UI,0,0.0,10,1,16.0,2,ASI,forest,M,,,,
@@ -44,7 +44,7 @@ G3,Shalkarol,ASE,SC,0,0.7,4,1,16.0,2,ASI,archipelago,K,,,,
 G6,Novara,IND,SC,0,1.3,9,1,19.0,2,,arid,G,,,,
 G7,Epigreia,ASE,PC,1,10.4,9,0,22.0,2,ICB,arid,G,,,,
 G8,Sacramentis,ASE,AC,4,28.4,5,1,21.0,2,ICB,temperate,F,,,,
-G11,Fodder,UTF,VR,15,21.6,4,0,21.0,2,ICB,forest,G,,,,Trade Port
+G11,Fodder,UTF,VR,15,21.6,4,0,21.0,2,ICB,forest,G,,,,
 G13,Warden,AFCO,PC,1,5.8,7,0,28.0,2,AFCO,archipelago,K,,,,
 G14,Semak IV,UTF,AC,4,29.5,6,1,10.0,2,ICB,jungle,G,,,,
 G19,Nausicaa,IND,JS,-1,0,3,1,27.0,2,ICB,jungle,K,,,,
@@ -53,7 +53,7 @@ H3,Celestalis,ASE,JS,-1,0.3,8,0,25.0,2,ASI,jungle,G,,,,
 H6,Skaro,ASE,SC,0,0.1,8,2,120.0,5,AI,ocean-rocky,F,\bSkaro\b(?! Pact),"Rocky world with a large ocean, inside the Bramble Patch Nebula (James)",,
 H7,Temidura,ASE,PC,1,9.3,6,1,24.0,2,ICB,arid,G,,,,
 H9,O'Neill,IND,SC,0,0.1,5,1,25.0,2,VTX,archipelago,K,(?<![\w-])O['’]Neill(?![\w-]),,,
-H11,Hence,UTF,AC,4,47.0,9,1,16.0,2,ICB,ocean,G,,,,Repair Yard (Damaged)
+H11,Hence,UTF,AC,4,47.0,9,1,16.0,2,ICB,ocean,G,,,,
 H12,Thork,UTF,RC,10,19.6,2,1,13.0,2,UNCI,temperate,F,,,,
 H13,Perik,UTF,PC,1,8.1,11,1,25.0,2,UNCI,temperate,G,,,,
 H15,Voluptus,SILK,UI,0,0.1,11,1,22.0,2,SSP,arid,G,,,,
@@ -63,25 +63,25 @@ H19,,,,,,,,,,,,K,,Star marker on the Turn 9 map with no record,,
 I1,Garibaldi,IND,SC,0,4.5,7,1,20.0,1,UNCI,ocean,F,,,,
 I3,New Slough,IND,JS,-1,0.4,10,0,18.0,2,UNCI,archipelago,K,,,,
 I10,Nord,UTF,RC,10,22.7,10,1,18.0,2,LKX,forest,K,,,,
-I11,Felgor,UTF,CC,20,40.2,10,0,28.0,2,ICB,archipelago,G,,,,
+I11,Felgor,UTF,CC,20,40.2,10,0,28.0,2,ICB,archipelago,G,,,,Repair Yard (Damaged)
 I12,Belstaff,UTF,RC,10,17.7,6,0,21.0,2,UNCI,tundra,G,,,,
 I16,Foobusant,SILK,PC,1,7.7,3,1,11.0,1,ICB,archipelago,K,,,,
 I17,Squideen,SILK,SC,0,0.7,4,1,17.0,2,SSP,savannah,G,,,,
 J7,New Devon,CPA,AC,4,0.3,4,3,23.0,2,CPA,arid,F,,,Agricultural,Trade Terminal
 J8,Parliament,UNITY 5,SC,0,0,2,1,17.0,2,,arid,K,(?:planet of|above|over|on|orbiting) Parliament\b,"Unity 5 orbital station above an arid world, as in the station image",,
-J10,Rigel,UTF,PC,1,9.3,7,0,17.0,2,UNCI,tundra,M,\bRigel\b(?! Mosley),,Industrial,
+J10,Rigel,UTF,PC,1,9.3,7,0,17.0,2,UNCI,tundra,M,\bRigel\b(?! Mosley),,Industrial,Trade Port
 J13,Bix,IND,SC,0,0,4,1,21.0,2,ICB,savannah,M,,,,
 J14,Sbreenar,SILK,AC,4,11.7,1,0,21.0,2,SSP,temperate,K,,,,
 J18,Snog,IND,SC,0,5.7,10,0,16.0,2,,tundra,M,,,,
 K4,Re'kateera,ASE,PC,1,10.4,10,1,27.0,2,ICB,temperate,K,,,,
 K5,Sigmaris,ASE,SC,0,7.6,6,1,24.0,2,ASI,savannah,F,,,,
 K7,Gosnell,IND,JS,-1,0.7,9,0,19.0,2,UNCI,arid,G,,,,
-K8,Sheridan,PFR,AC,4,33.9,10,1,27.0,2,UNCI,forest,G,,,,Trade Port; Space Detection Network 1
+K8,Sheridan,PFR,AC,4,33.9,10,1,27.0,2,UNCI,forest,G,,,,Space Detection Network 1
 K9,Isen,IND,SC,0,0.3,10,3,23.0,2,ZPA,temperate,F,,,,
 K10,,,,,,,,,,,,M,,Star marker on the Turn 9 map with no record,,
-K12,Crashdump,SILK,AC,4,23.3,10,1,28.0,1,ICB,industrial,G,,Renowned nightclubs,Cultural,Repair Yard
-K14,Lindor Outpost,UTF,VP,0,1.1,4,0,27.0,2,UNCI,archipelago,K,,,,Trade Port
-K15,Prime,SILK,CC,20,31.6,5,1,29.0,2,SSP,forest,K,(?<!Unity )\bPrime\b(?! Minister),,,
+K12,Crashdump,SILK,AC,4,23.3,10,1,28.0,1,ICB,industrial,G,,Renowned nightclubs,Cultural,Trade Port
+K14,Lindor Outpost,UTF,VP,0,1.1,4,0,27.0,2,UNCI,archipelago,K,,,,
+K15,Prime,SILK,CC,20,31.6,5,1,29.0,2,SSP,forest,K,(?<!Unity )\bPrime\b(?! Minister),,,Repair Yard
 K16,Donnamar,SILK,PC,1,11.0,5,0,22.0,2,SSP,savannah,K,,,,
 K17,Overflow,SILK,RC,10,27.5,11,0,13.0,2,UNCI,jungle,K,,,,
 L1,Newspeak,IND,UI,0,0.0,11,0,22.0,2,,forest,M,,,,
@@ -100,21 +100,21 @@ M11,New Cornwall,CPA,CC,20,62.8,10,1,25.0,2,CPA,arid,M,,,,Repair Yard
 M12,Grimes Well,CPA,PC,1,0.1,10,0,26.0,1,CPA,ocean,G,,,,
 M13,Kimberia,CPA,SC,0,0,4,1,20.0,2,UEX,arid,K,,,,
 M14,Pankhurst,IND,UI,0,0.0,9,0,21.0,2,,arid,G,,,,
-M15,Subprime,SILK,VR,15,34.7,10,1,28.0,2,ICB,archipelago,K,,,,Trade Port
+M15,Subprime,SILK,VR,15,34.7,10,1,28.0,2,ICB,archipelago,K,,,,
 M17,Terrenz Matheus,SILK,JS,-1,1.1,7,0,14.0,2,SSP,savannah,F,,,,
 N5,Rogan's World,PFR,AC,4,22.9,5,0,21.0,2,UNCI,temperate,M,,,,
 N6,Pelican,PFR,AC,4,29.5,5,0,25.0,2,ZB,temperate,K,,,,
-N7,Turing,PFR,CC,20,44.3,10,0,15.0,2,UNCI,industrial,G,,Colonial capital,,
+N7,Turing,PFR,CC,20,44.3,10,0,15.0,2,UNCI,industrial,G,,Colonial capital,,Repair Yard
 N10,Potoss-6,CPA,SC,0,0.4,8,2,21.0,2,CPA,tundra,F,,,,
 N12,Hades IV,CPA,AC,4,66.7,7,2,27.0,2,CPA,jungle,K,,,Extractive,Trade Port; LTF Government Organisation
 N13,Bal-D,CPA,SC,0,9.6,10,0,21.0,1,CPA,arid,G,,,,
-N14,Galaga-D,SILK,BA,2,66.0,8,0,24.0,2,SSP,arid,F,,,,Trade Port
+N14,Galaga-D,SILK,BA,2,66.0,8,0,24.0,2,SSP,arid,F,,,,
 N15,Spideros,SILK,JS,-1,0.7,10,0,17.0,2,SSP,ocean,G,,,,
-O6,New Edinburgh,PFR,AC,4,22.9,10,0,26.0,2,ICB,arid,G,,,Financial,Repair Yard
+O6,New Edinburgh,PFR,AC,4,22.9,10,0,26.0,2,ICB,arid,G,,,Financial,Trade Port
 O7,Glint,PFR,VR,15,52.5,6,0,16.0,2,ICB,archipelago,K,,,,
 O8,Kinjun,PFR,PC,1,9.3,10,1,19.0,2,ICB,ocean,M,,,,
 O9,Serpentis,PFR,AC,4,35.0,6,0,10.0,2,ICB,temperate,G,,,,
-O11,Chakravaat,VCW,JS,-1,0.1,10,0,24.0,2,UNCI,toxic,K,,"Toxic clouds, constant acid monsoons",Exotic,
+O11,Chakravaat,VCW,JS,-1,0.1,10,0,24.0,2,UNCI,toxic,K,,"Toxic clouds, constant acid monsoons",Exotic,Trade Port
 O14,Tempest Grove,VCW,AA,6,47.8,8,1,22.0,2,VCW,storm-ocean,F,,"Lush, stormy ocean",,
 O16,Arbok,IND,SC,0,0.6,7,0,18.0,1,,archipelago,G,,,,
 O18,Neo Sendai,IND,SC,0,0.1,9,1,21.0,2,UNCI,archipelago,F,,,,
@@ -123,28 +123,28 @@ P3,Thatcher,IND,SC,0,2.7,10,0,15.0,2,,ocean,K,\bThatcher\b(?! Makepeace),,,
 P4,Nob,IND,SC,0,0.1,10,1,23.0,2,,savannah,G,,,,
 P6,O'Rourke,PFR,RC,10,27.8,10,0,20.0,2,UNCI,temperate,G,,,,
 P11,Brightest Den,VCW,PC,1,10.4,9,0,25.0,1,VCW,scorched,M,,"People live underground, close to sun",,
-P12,Kedros,VCW,CC,20,36.1,6,1,26.0,2,VCW,forest,G,,Forest,,
+P12,Kedros,VCW,CC,20,36.1,6,1,26.0,2,VCW,forest,G,,Forest,,Repair Yard
 P14,Barren Red,VCW,PC,1,10.4,5,0,25.0,2,EFC,barren,G,,Mining,,
 P19,Aeryn,IND,SC,0,0.8,6,0,25.0,2,,jungle,M,,,,
 Q1,Teal'c,IND,SC,0,2.1,5,1,22.0,2,,temperate,K,,,,
 Q9,Gont,VC,AC,4,45.6,8,0,17.0,2,AUR,ocean,G,,,,
 Q14,Vándor,VCW,VR,15,27.8,4,0,26.0,2,VCW,ice,K,,Space iceland,,
 R6,Osskil,VC,VP,0,0.2,11,1,16.0,2,AUR,temperate,M,,,,
-R7,Earthsea,VC,VR,15,57.1,7,0,26.0,2,AUR,archipelago,G,,Inferred from the name only,,
+R7,Earthsea,VC,VR,15,57.1,7,0,26.0,2,AUR,archipelago,G,,Inferred from the name only,,Repair Yard
 R8,Bajor,PFR,BA,2,9.2,7,0,2.0,2,ICB,forest,K,,,,
 R10,Frigid Spring,VCW,SC,0,3.8,5,1,22.0,2,VCW,tundra,K,,Barren & misty,,
-R11,Aeithalis,VCW,AA,6,20.0,12,1,18.0,2,UNCI,jungle,K,,Rainforest,,Repair Yard
+R11,Aeithalis,VCW,AA,6,20.0,12,1,18.0,2,UNCI,jungle,K,,Rainforest,,
 R12,Dross,IND,JS,-1,0.1,3,1,24.0,2,VTX,temperate,G,,Large class M planet with a rich biosphere,,
 R15,Sakura,SNG,PC,1,6.9,2,0,17.0,2,SNG,temperate,G,,,,
 R16,Polgara,SNG,AC,4,44.8,11,1,24.0,1,SNG,temperate,K,,,,
 S2,Trotsky,IND,SC,0,0.7,8,1,18.0,2,RPI,jungle,G,,,,
-S5,Atuan,VC,BA,2,9.7,5,1,16.0,1,AUR,archipelago,G,,,,Repair Yard
-S7,Havnor,VC,AA,6,28.6,4,0,27.0,2,AUR,temperate,K,,,Cultural,
+S5,Atuan,VC,BA,2,9.7,5,1,16.0,1,AUR,archipelago,G,,,,
+S7,Havnor,VC,AA,6,28.6,4,0,27.0,2,AUR,temperate,K,,,Cultural,Trade Port
 S9,Hellebore,IND,JS,-1,0.1,8,3,23.0,2,UNCI,arid,K,,,,
-S11,Kahawai,VCW,UI,0,0.0,4,0,25.0,2,VCW,archipelago,G,,Archipelagos,,Trade Port
+S11,Kahawai,VCW,UI,0,0.0,4,0,25.0,2,VCW,archipelago,G,,Archipelagos,,
 S12,Moon Weaver,VCW,SC,0,2.5,12,0,26.0,1,VCW,temperate,G,,Lots of moons,,
 S13,Kahurangi,VCW,JS,-1,0.1,6,0,25.0,2,VCW,archipelago,K,,Archipelago,,
-S15,Osquivel,SNG,RC,10,33.0,6,0,16.0,1,SNG,barren,K,,Rich in rare industrial elements,Extractive,Repair Yard
+S15,Osquivel,SNG,RC,10,33.0,6,0,16.0,1,SNG,barren,K,,Rich in rare industrial elements,Extractive,Trade Port
 S16,Zhaan,IND,SC,0,5.0,5,0,27.0,2,,ocean,K,,,,
 S19,Y5,IND,SC,0,1.0,3,1,21.0,2,,barren,G,,"Barren wastes, domed colonies",,
 S20,X14,IND,SC,0,0,3,1,15.0,2,,archipelago,F,,,,
@@ -153,7 +153,7 @@ T3,Urbani,IND,SC,0,0,9,1,18.0,2,,savannah,G,,,,
 T4,Selidor,VC,VP,0,0.1,8,0,23.0,2,AUR,arid,K,,,,
 T8,Y15,IND,SC,0,1.0,9,0,18.0,2,,temperate,K,,,,
 T10,Dragon,VCW,JS,-1,0.4,9,0,23.0,2,VCW,volcanic,K,,Volcanic,,
-T15,Luna Piena,SNG,CC,20,24.7,3,0,14.0,2,HSC,jungle,M,,,,
+T15,Luna Piena,SNG,CC,20,24.7,3,0,14.0,2,HSC,jungle,M,,,,Repair Yard
 T19,Monokoke,IND,SC,0,0.0,4,0,23.0,2,ICB,temperate,K,,,,
 U3,BA17,IND,SC,0,1.3,8,0,16.0,2,UEX,arid,G,,,,
 U6,Gordon,IND,JS,-1,8.0,8,1,17.0,2,UNCI,ocean,K,,,,
