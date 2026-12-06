@@ -15,7 +15,7 @@
   {{- end }}
 {{- end }}
 {{- $current := 0 }}
-{{- range after 1 $rows }}{{ $t := int (index . 0) }}{{ if gt $t $current }}{{ $current = $t }}{{ end }}{{ end }}
+{{- range after 1 $rows }}{{ if eq (index . 1) $code }}{{ $t := int (index . 0) }}{{ if gt $t $current }}{{ $current = $t }}{{ end }}{{ end }}{{ end }}
 {{- $cards := slice }}
 {{- range $name, $hist := $byUnit }}
   {{- $hist = sort $hist "turn" }}

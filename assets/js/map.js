@@ -886,6 +886,7 @@ async function renderPanel(s) {
       ${row("Enter or leave", `${systemMP(s)} MP (${systemMP(s) * DAYS_PER_MP} days)${systemMP(s) === 5 ? ", Deep Gravity Well" : ""}`)}
     </dl>
     ${forcesHTML(s)}
+    ${assetsHTML(s)}
     ${descriptions[s.system] ? `<h3>Description</h3><p class="map-desc">${esc(descriptions[s.system])}</p>` : ""}
     <h3>In the GNN</h3><div id="map-gnn"><p class="muted">Loading…</p></div>
     <h3>Adjacent systems</h3>
@@ -1042,12 +1043,18 @@ unitRows.forEach((u) => {
   unitHistory.get(key).push({ ...u, turnN: parseInt(u.turn, 10) || 0, sys: resolveSystem(u.system) });
 });
 unitHistory.forEach((rows) => rows.sort((a, b) => a.turnN - b.turnN));
-// Only units with a position recorded for the current turn appear; older positions are history.
-const currentTurn = Math.max(0, ...unitRows.map((u) => parseInt(u.turn, 10) || 0));
+// Only units with a position recorded for their faction's latest turn appear; older positions are
+// history. Each faction has its own latest turn, so a faction whose turn Control has not yet resolved
+// keeps showing its last published positions.
+const factionTurn = new Map(); // faction -> latest turn recorded for it
+unitRows.forEach((u) => {
+  const t = parseInt(u.turn, 10) || 0;
+  if (t > (factionTurn.get(u.faction) || 0)) factionTurn.set(u.faction, t);
+});
 const unitsAt = new Map(); // hex -> visible units there this turn
 unitHistory.forEach((rows) => {
   const last = rows[rows.length - 1];
-  if (last.turnN === currentTurn && last.status === "based" && last.sys) {
+  if (last.turnN === factionTurn.get(last.faction) && last.status === "based" && last.sys) {
     if (!unitsAt.has(last.sys.hex)) unitsAt.set(last.sys.hex, []);
     unitsAt.get(last.sys.hex).push(last);
   }
@@ -1177,7 +1184,8 @@ function showSummary(s) {
       ${row("M25 limit", s.m25_au !== "" ? esc(parseFloat(s.m25_au)) + " AU" : "Not recorded")}
       ${row("Enter or leave", `${systemMP(s)} MP (${systemMP(s) * DAYS_PER_MP} days)`)}
     </dl>
-    ${forcesSummaryHTML(s)}`;
+    ${forcesSummaryHTML(s)}
+    ${assetsHTML(s, "map-assets map-assets-sum")}`;
   summaryCard.hidden = false;
 }
 function hideSummary() {
@@ -1231,9 +1239,19 @@ function forcesHTML(s) {
   const units = unitsAt.get(s.hex);
   if (!units || !units.length) return "";
   const turn = Math.max(...units.map((u) => u.turnN));
+  const older = [...new Set(units.filter((u) => u.turnN < turn).map((u) => u.faction))];
+  const note = `As at Turn ${turn}.` + (older.length
+    ? ` ${older.map(esc).join(", ")} as at Turn ${Math.max(...units.filter((u) => u.turnN < turn).map((u) => u.turnN))}.` : "");
   return `<h3>Forces present</h3><ul class="map-forces">${units.map((u) =>
     `<li>${unitIconHTML(u)}<span><strong>${esc(u.name)}</strong> <span class="muted">${esc(unitClass(u))} · ${esc(u.faction)}</span></span></li>`
-  ).join("")}</ul><p class="muted small">As at Turn ${turn}.</p>`;
+  ).join("")}</ul><p class="muted small">${note}</p>`;
+}
+// Assets: infrastructure at the system, from the assets column of systems.csv (Stardata's
+// Infrastructure column, simplified), separated by semicolons.
+function assetsHTML(s, cls = "map-assets") {
+  const items = (s.assets || "").split(";").map((a) => a.trim()).filter(Boolean);
+  if (!items.length) return "";
+  return `<h3>Assets</h3><ul class="${cls}">${items.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>`;
 }
 
 // Movement trails: a curved line for each move between recorded turns. With units picked in the

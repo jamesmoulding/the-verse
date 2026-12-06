@@ -366,6 +366,9 @@ td.self { background: repeating-linear-gradient(45deg, var(--border) 0 4px, tran
 .map-forces-sum { list-style: none; padding: 0; margin: 0; }
 .map-forces-sum li { display: flex; align-items: center; gap: .3rem; margin: .2rem 0; }
 .map-forces-sum li span { margin-left: .2rem; }
+.map-assets { list-style: none; padding: 0; margin: 0; font-size: .9rem; }
+.map-assets li { margin: .25rem 0; padding-left: .9rem; position: relative; }
+.map-assets li::before { content: "\25C6"; position: absolute; left: 0; font-size: .6rem; top: .3rem; opacity: .7; }
 .map-enter { width: 0; height: 0; }
 .map-enter button { position: absolute; top: var(--enter-top, 14px); left: 0; transform: translateX(-50%); white-space: nowrap; pointer-events: auto; cursor: pointer; font: 700 15px/1 system-ui, sans-serif; letter-spacing: .02em; color: #1a1300; background: #f0b429; border: 1px solid #ffd77a; border-radius: 2rem; padding: 10px 20px; box-shadow: 0 0 8px rgba(240,180,41,.6); animation: map-enter-glow 2.2s ease-in-out infinite; }
 .map-enter button:hover, .map-enter button:focus-visible { background: #ffd060; outline: none; box-shadow: 0 0 14px rgba(255,208,96,.95); }
