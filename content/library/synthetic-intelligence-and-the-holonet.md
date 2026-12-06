@@ -110,7 +110,7 @@ toc: true
 
 7.3 Customs screening at the colony or orbital level is conducted continuously. The likelihood of detection increases considerably where the authorities of a system raise its state of alert or impose restrictions upon traffic, albeit at a corresponding cost to trade and information transfer.
 
-7.4 Hunter-killer (HK) programs, being narrow systems designed to locate and destroy unlicensed intelligences, form a standard component of the cyber-defence arrangements of most states, the Federation among them. The Alarian Imperium is a notable exception, relying instead upon licensed connectivity and upon physical inspection.
+7.4 Hunter-killer (HK) programmes, being narrow systems designed to locate and destroy unlicensed intelligences, form a standard component of the cyber-defence arrangements of most states, the Federation among them. The Alarian Imperium is a notable exception, relying instead upon licensed connectivity and upon physical inspection.
 
 7.5 The Harper Isolation Principle remains the decisive safeguard. Wherever critical systems are isolated, an intelligence that has penetrated a network may inflict damage upon commerce and information, but is unlikely to endanger life directly or at scale.
 
