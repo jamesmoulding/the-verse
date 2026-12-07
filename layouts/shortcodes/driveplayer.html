@@ -1,0 +1,10 @@
+{{- /* Google Drive media player: {{< driveplayer id="FILE_ID" title="..." caption="..." height="110" >}}
+     The file must be shared as "Anyone with the link". */ -}}
+{{- $id := .Get "id" -}}
+{{- $height := .Get "height" | default "110" -}}
+<figure class="drive-player">
+  <iframe src="https://drive.google.com/file/d/{{ $id }}/preview" title="{{ .Get "title" }}" style="height: {{ $height }}px" loading="lazy" allow="autoplay" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  {{- with .Get "caption" }}
+  <figcaption>{{ . }} <a href="https://drive.google.com/file/d/{{ $id }}/view">Open in Google Drive</a></figcaption>
+  {{- end }}
+</figure>

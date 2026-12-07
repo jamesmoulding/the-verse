@@ -37,4 +37,6 @@ GNN political commentator Bruno Gramaldo said the crisis went beyond a technical
 
 GNN will continue to follow this story. Holocasters Dano and Zila held a special holocast on the crisis, [listen now](https://drive.google.com/file/d/1hu6RPSvWmpwW1n3zp5oz635fOVRyzNs9/view?usp=sharing).
 
+{{< driveplayer id="1hu6RPSvWmpwW1n3zp5oz635fOVRyzNs9" title="Holocast: Dano and Zila on the VC continuity crisis" caption="Holocast: Dano and Zila on the VC continuity crisis." >}}
+
 ***This has been GNN, live from Sector 005. Bringing you news from across the Verse, as it happens.***
