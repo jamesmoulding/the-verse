@@ -202,6 +202,9 @@ td.self { background: repeating-linear-gradient(45deg, var(--border) 0 4px, tran
 .bulletin .masthead { display: block; width: 100%; border-radius: .6rem; margin-bottom: 1rem; }
 .bulletin > p > img { width: 100%; border-radius: .5rem; margin: 1.5rem 0 .25rem; }
 .loop-video { display: block; width: 100%; height: auto; border-radius: .5rem; margin: 1.5rem 0 .25rem; background: #000; }
+.drive-player { margin: 1.5rem 0; }
+.drive-player iframe { display: block; width: 100%; border: 1px solid var(--border); border-radius: .5rem; background: #000; }
+.drive-player figcaption { margin-top: .4rem; font-size: .88rem; color: var(--muted); }
 
 /* Light / dark switch in the footer */
 .theme-switch { display: inline-flex; gap: .3rem; align-items: center; flex-wrap: wrap; }
