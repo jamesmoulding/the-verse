@@ -5,7 +5,7 @@ staryear: 2603
 date: 2026-12-07
 ---
 
-{{< loopvideo src="/video/gnn/turn-13/01.mp4" poster="/images/gnn/turn-13/01.jpg" alt="VC in crisis: special report" >}}
+{{< loopvideo src="/video/gnn/turn-13/vc-crisis-2s.mp4" poster="/images/gnn/turn-13/01.jpg" alt="VC in crisis: special report" >}}
 
 ## GNN SPECIAL REPORT | VC CONTINUITY IN CRISIS
 
