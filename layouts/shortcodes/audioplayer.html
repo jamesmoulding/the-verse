@@ -1,0 +1,17 @@
+{{- /* Audio player using the browser's own controls:
+     {{< audioplayer src="/audio/file.m4a" title="..." caption="..." drive="DRIVE_FILE_ID" >}}
+     src is a file under static/. Until that file exists, the optional Drive file
+     (shared as "Anyone with the link") is shown in Drive's own player instead. */ -}}
+{{- $src := .Get "src" -}}
+{{- $drive := .Get "drive" -}}
+{{- $local := and $src (fileExists (path.Join "static" $src)) -}}
+<figure class="audio-player">
+  {{- if $local }}
+  <audio controls preload="metadata" src="{{ $src | relURL }}" aria-label="{{ .Get "title" }}"></audio>
+  {{- else if $drive }}
+  <iframe class="audio-drive" src="https://drive.google.com/file/d/{{ $drive }}/preview" title="{{ .Get "title" }}" loading="lazy" allow="autoplay" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  {{- end }}
+  {{- with .Get "caption" }}
+  <figcaption>{{ . }}{{ if $local }} <a href="{{ $src | relURL }}" download>Download</a>{{ else if $drive }} <a href="https://drive.google.com/file/d/{{ $drive }}/view">Open in Google Drive</a>{{ end }}</figcaption>
+  {{- end }}
+</figure>
