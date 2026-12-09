@@ -43,7 +43,7 @@ GNN will continue to follow this story. Holocasters Dano and Zila held a special
 
 ## RIKER VETERAN TO LEAD NEW TERRAN NAVAL ACADEMY
 
-Commander Ilze Varnholt has been appointed to lead the development of the new Federal Naval Academy on Thork, the colonial administration announced this week. Her predecessor, Commander Pentek Farneer of Special Forces Command, died suddenly in a training accident last cycle.
+Commander Ilze Varnholt has been appointed to lead the development of the new Federal Naval Academy on Thork, the Terran colonial administration announced this week. Her predecessor, Commander Pentek Farneer, died suddenly in a training accident last cycle.
 
 Described as a “young hotshot” by her colleagues, Commander Varnholt is understood to have served as chief political officer alongside Fleet Admiral Skarsgård during the occupation of Riker and Reason. Sector Governor Prem Sheev presented Varnholt to the assembled interstellar press at a short ceremony on Thork, at the construction site of the new academy. A small guard of officers from the Thork garrison stood behind her. She did not speak to reporters and was not available to comment following the ceremony.
 
