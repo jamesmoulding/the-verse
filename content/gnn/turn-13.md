@@ -39,4 +39,30 @@ GNN will continue to follow this story. Holocasters Dano and Zila held a special
 
 {{< audioplayer src="/audio/gnn/turn-13-holocast.m4a" drive="1hu6RPSvWmpwW1n3zp5oz635fOVRyzNs9" title="Holocast: Dano and Zila on the VC continuity crisis" caption="Holocast: Dano and Zila on the VC continuity crisis." >}}
 
+## RIKER VETERAN TO LEAD NEW TERRAN NAVAL ACADEMY
+
+Commander Ilze Varnholt has been appointed to lead the development of the new Federal Naval Academy on Thork, the colonial administration announced this week. Her predecessor, Commander Pentek Farneer of Special Forces Command, died suddenly in a training accident last cycle.
+
+Described as a “young hotshot” by her colleagues, Commander Varnholt is understood to have served as chief political officer alongside Fleet Admiral Skarsgård during the occupation of Riker and Reason. Sector Governor Prem Sheev presented Varnholt to the assembled interstellar press at a short ceremony on Thork, at the construction site of the new academy. A small guard of officers from the Thork garrison stood behind her. She did not speak to reporters and was not available to comment following the ceremony.
+
+GNN understands Kang Training Group, the Aegis Strategic Systems subsidiary that plays a key role in running officer academies elsewhere in the Federation, is first in line for the federal tender to run the new institution. No date has been set for the first intake of cadets. A Federal Colonial Office spokesperson called the appointment proof that "the Federation stands strong and we are looking to the next generation for those who will step up and defend it."
+
+## NEWS IN BRIEF
+
+### PILGRIMS DRAWN TO SKARO'S "LIGHT FROM THE OUTER WORLD"
+
+Rumours of a new cult are emerging on Skaro. Small numbers of visitors are said to be braving the international tensions and the fleets in orbit to catch a glimpse of the Promethean complex, which some are calling The Light from the Outer World.
+
+### SNG WITHDRAWS GROUND FORCES FROM Y5
+
+Solas na Gealaí has withdrawn the Morrigan Tactical Division from Y5, ending a deployment that began earlier this year in support of humanitarian work on the colony. While on Y5, the division's engineers worked alongside the Benzhar Hegemony to repair damaged habitat domes,build Bionid emergency shelters, and they train local forces in emergency evacuation drills. The division is being redeployed to Parliament.
+
+SNG diplomats said: "In the interest of Y5 maintaining its sovereignty, SNG will be pulling back its forces, to allow local factions to take the reins. Our Mah'alleinir Fleet is nearby to lend aid if needed, and we are remaining vigilant to the Bionid threat."
+
+### AMITY STATION SUFFERS COLLAPSE IN FORTUNES
+
+Amity Station has suffered a catastrophic collapse in both its population and its economy, according to relief workers on the colony. Large numbers of colonists have left the colony since the Alarian assault destroyed the colony's orbital station, through which almost all of its trade and supplies passed. Republic relief teams, joined by international aid including SILK and a VC fleet in orbit over the past year, continue to deliver food, medicine and power to the settlements that remain, and aid workers describe the situation as stabilising but fragile.
+
+The Republic has announced no plans to rebuild the orbital, and without it the beleaguered colony has no means of restoring regular trade volumes. As a result, the colony is now reliant on state aid to support the services, amenities and infrastructure on Amity.
+
 ***This has been GNN, live from Sector 005. Bringing you news from across the Verse, as it happens.***
