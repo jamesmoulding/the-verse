@@ -39,6 +39,8 @@ GNN will continue to follow this story. Holocasters Dano and Zila held a special
 
 {{< audioplayer src="/audio/gnn/turn-13-holocast.m4a" drive="1hu6RPSvWmpwW1n3zp5oz635fOVRyzNs9" title="Holocast: Dano and Zila on the VC continuity crisis" caption="Holocast: Dano and Zila on the VC continuity crisis." >}}
 
+![Riker veteran to lead new terran naval academy](/images/gnn/turn-13/02.jpg)
+
 ## RIKER VETERAN TO LEAD NEW TERRAN NAVAL ACADEMY
 
 Commander Ilze Varnholt has been appointed to lead the development of the new Federal Naval Academy on Thork, the colonial administration announced this week. Her predecessor, Commander Pentek Farneer of Special Forces Command, died suddenly in a training accident last cycle.
