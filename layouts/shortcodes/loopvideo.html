@@ -1,2 +1,2 @@
 {{- /* Silent looping video: {{< loopvideo src="/video/..." poster="/images/..." alt="..." >}} */ -}}
-<video class="loop-video" src="{{ .Get "src" | relURL }}"{{ with .Get "poster" }} poster="{{ . | relURL }}"{{ end }} autoplay loop muted playsinline preload="metadata" aria-label="{{ .Get "alt" }}"></video>
+<div class="loop-video-wrap"><video class="loop-video" src="{{ .Get "src" | relURL }}"{{ with .Get "poster" }} poster="{{ . | relURL }}"{{ end }} autoplay loop muted playsinline preload="metadata" aria-label="{{ .Get "alt" }}"></video></div>
