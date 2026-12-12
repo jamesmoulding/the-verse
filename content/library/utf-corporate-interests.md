@@ -2,7 +2,7 @@
 title: "A Guide to UTF Corporate Interests"
 description: "The Twelve Directorships that run the United Terran Federation economy."
 faction: utf
-weight: 1
+weight: 2
 ---
 
 The “Twelve Directorships” collectively control ~98% of the UTF economy. Each megacorp is actually a holding structure containing thousands of subsidiaries, shell companies, and sector monopolies. The boards of these twelve corporations form the Strategic Economic Council, the body that truly determines who becomes Supreme Chancellor.

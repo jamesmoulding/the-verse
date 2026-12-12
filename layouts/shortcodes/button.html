@@ -1,0 +1,4 @@
+{{- /* A button linking to a page of the site: {{< button page="/library/history-of-the-verse" >}}Label{{< /button >}} */ -}}
+{{- $p := site.GetPage (.Get "page") -}}
+{{- if not $p }}{{ errorf "button shortcode: no page %q (%s)" (.Get "page") .Position }}{{ end -}}
+<p><a class="button" href="{{ $p.RelPermalink }}">{{ .Inner | plainify }}</a></p>

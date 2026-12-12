@@ -1,7 +1,7 @@
 ---
 title: "Synthetic Intelligence and the Holonet"
 description: "Soong Institute, Mars. Public Briefing Series, SI/PB/2602/07."
-weight: 8
+weight: 9
 toc: true
 ---
 

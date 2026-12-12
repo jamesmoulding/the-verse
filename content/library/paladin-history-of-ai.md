@@ -1,7 +1,7 @@
 ---
 title: "A Potted History of Advanced Artificial Intelligence"
 description: "Safeguarding the Future: a Paladin Long Read Series."
-weight: 3
+weight: 4
 toc: true
 ---
 

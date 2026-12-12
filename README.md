@@ -16,6 +16,7 @@ every time something is pushed to `main`.
 | Diplomacy: Diplomatic Relations | `content/diplomacy/relations.md` |
 | Diplomatic relation grid | `data/relations.yaml` |
 | Library (background reading) | `content/library/*.md` |
+| History of the Verse (summary and chronology) | `content/library/history-of-the-verse.md` |
 | Map: star systems | `assets/map/systems.csv` |
 | Map: founders, colours, grades | `data/founders.yaml`, `data/map_factions.yaml`, `data/grades.yaml` |
 | Map: system descriptions | `data/descriptions.yaml` |
@@ -146,7 +147,7 @@ the map's "In the GNN" list decides which stories count for each system.
 
 ## Library pages
 
-Add `toc: true` to a page's header for a contents bar. Add
+Pages are listed in `weight` order, lowest first; History of the Verse is `weight: 1`. Add `toc: true` to a page's header for a contents bar. Add
 `gnn_mentions: ["Unity 5"]` to list every GNN story whose headline or text mentions those
 words (the Unity 5 and Skaro Pact pages work this way). Images with a caption are written
 `![short description](/images/library/name.jpg "Caption text")`.
