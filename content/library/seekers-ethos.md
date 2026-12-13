@@ -2,7 +2,7 @@
 title: "The Seekers Ethos"
 description: "The founding myth and Tenets of the Seekers Commonwealth."
 faction: skc
-weight: 2
+weight: 3
 ---
 
 ## Faction summary

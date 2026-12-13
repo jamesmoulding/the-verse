@@ -1,7 +1,7 @@
 ---
 title: "Bionid Briefing 2600CE"
 description: "Bionid Hivemind Entity (BHE). Prepared for the Anti-Bionid Federation Council."
-weight: 5
+weight: 6
 toc: true
 ---
 

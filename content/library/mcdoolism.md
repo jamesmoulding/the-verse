@@ -1,7 +1,7 @@
 ---
 title: "McDoolism"
 description: "A Theoretical Overview & Historical Record of McDoolism."
-weight: 4
+weight: 5
 toc: true
 ---
 
