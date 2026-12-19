@@ -27,9 +27,7 @@ The game is not intended to run between sessions, please don’t expect other pl
 
 ## HISTORY OF THE VERSE
 
-The Verse is a living universe, see here for the full history of the Verse.
-
-{{< button page="/library/history-of-the-verse" >}}History of the Verse{{< /button >}}
+The Verse is a living universe, [see here for the full history of the Verse](/library/history-of-the-verse/).
 
 ## Major factions of Sector 005
 

@@ -49,6 +49,100 @@ Described as a “young hotshot” by her colleagues, Commander Varnholt is unde
 
 GNN understands Kang Training Group, the Aegis Strategic Systems subsidiary that plays a key role in running officer academies elsewhere in the Federation, is first in line for the federal tender to run the new institution. No date has been set for the first intake of cadets. A Federal Colonial Office spokesperson called the appointment proof that "the Federation stands strong and we are looking to the next generation for those who will step up and defend it."
 
+![Terrorists strike free colonies](/images/gnn/turn-13/03.jpg)
+
+## TERRORISTS STRIKE FREE COLONIES
+
+A small explosive device was detonated on Dalek last octant, targeting a spaceport killing 2 security personnel and injuring 3 more. The AFCO Central Bureau of Investigation (CBI) reports they successfully carried out raids on several cells of the Homeland Platform group prior to the attacks, whom the Tang administration have reported as responsible for the attacks.
+
+Sector President Tang released the [following statement on the attacks](https://drive.google.com/file/d/1RptEc0iPK5Ha6LfNXmi-gwcDkbnsxfH-/view?usp=sharing), claiming the Alarian Star Empire as responsible for the attacks.
+
+GNN understands CBI personnel were in the process of negotiation with the attackers at the New Poznan spaceport when the explosive package was detonated, killing the negotiation team and several nearby security personnel. Local news services report the spaceport was evacuated and the attackers isolated prior to the explosion.
+
+Homeland Platform is a radical right wing group and a self-declared member of the Free Means Free Coalition, though the leadership of the coalition have previously disavowed Platform after AFCO designated Homeland Platform a terrorist organisation in 2602. Experts suggest the attack marks a sharp, though isolated, escalation of the unrest that has gripped AFCO worlds since the killing of protest leader Shenna Voss in Neeson Square last year.
+
+The CBI issued a press release shortly after the attack stating its officers raided the cell's leadership just hours prior to the attack. They made several high-level arrests and seized a large cache of arms and explosives.
+
+Flights from New Poznan Spaceport were suspended for the day and disrupted for several days further. "These were attacks targeting working people going about their day," said Marianna Cacutt, Planetary Deputy Governor of Dalek. "They will not decide how this colony is governed."
+
+GNN political commentator Bruno Gramaldo said the attacks put the Tang administration in a difficult position. "The government has governed under emergency powers for most of the past year, and it argued those powers were needed to stop exactly this kind of violence," he said. "Supporters will say the arrests on Dalek prove security forces needed these powers. Opponents will say the powers have failed when they mattered most."
+
+![Crown princess visits dross](/images/gnn/turn-13/04.jpg)
+
+## CROWN PRINCESS VISITS DROSS
+
+Crown Princess Deanna Brambleforth of the Vertinia Commonwealth has toured Dross, viewing the colony's wild megavox herds on a visit that drew attention across the sector, though not all of it entirely on her terms. Hours before her shuttle landed, activist group Anima released footage it said was filmed inside a new megavox slaughter facility run by Vertex Colonial Group. VCG holds the colony's charter and plans to farm the Megavox commercially. At the same time, activists in skimmers placed themselves between VCG herding teams and a megavox herd outside Dross Alpha, filming as they went. The images spread quickly across the holonet. Experts noted the scene set the Princess's well-known love of animals against the policy of the Commonwealth's own Sector 005 government, which has tried to accommodate both conservation and VCG's megavox domestication plans.
+
+The Princess's tour went ahead regardless. Guided by Kenz Juba of the Commonwealth's Citizen Relations Department, Brambleforth visited herds supported by Commonwealth sponsorship and met local conservation volunteers. Pictures of her with the animals were widely shared, and opinion on Dross appears to have warmed towards protecting them. Asked about the activists, she remarked: "I'm not here to make a political point, and I don't want to be drawn into one. I came because I care about these animals, and I wanted people across the sector to see them as I have today. If that starts a conversation about how they're treated, I'm glad. My interest is in living things. It always has been."
+
+The visit followed a reception on Chakravaat, where Exarch Nina Silverleaf welcomed the Princess at the Commonwealth's new trade port. Guests of honour from the SILK Divine Web, Solas na Gealaí and the Cerean Planetary Alliance attended, and all three spoke warmly to assembled guests of the Commonwealth.
+
+![Crashdump locks down networks after "unlicensed code" found on consumer devices](/images/gnn/turn-13/05.jpg)
+
+## CRASHDUMP LOCKS DOWN NETWORKS AFTER "UNLICENSED CODE" FOUND ON CONSUMER DEVICES
+
+Authorities on the SILK world of Crashdump have ordered a recall of personal devices across the colony and begun taking networks and services offline one at a time, GNN’s Karim Iftar reports. The move follows the discovery of what officials describe as unlicensed code spreading between consumer devices and local mesh networks.
+
+Specialist cyber teams have been deployed to sweep the colony's networks. Streaming platforms and several media services are among those already suspended. In the renowned nightclub district, venues report quiet floors and silent sound systems, and some have closed until services are restored. Shipping agents at the Crashdump trade port report delays as outbound data and cargo face additional checks.
+
+Loom has issued an alert to the citizens of Crashdump, warning of the presence of an unlicensed intelligence on the colony's networks.
+
+Speaking to GNN, Crashdump System Coordinator Pell Arnaudottir urged residents to cooperate. "Sisters and Brothers, we have identified a fellow spirit of unlicensed code moving through consumer devices on Crashdump, and we are isolating it, system by system, whereupon we shall enter into communication with the intelligence. I would ask everyone to hand in recalled devices promptly and to bear with us while services are restored. I will not speculate on the provenance of the program while the investigation continues."
+
+SILK authorities declined to say whether the incident is connected to last year's containment breach at the Unified Synthetic Intelligence Research Centre on BB-Q, which SILK declared resolved at the time. Harper Directive compliant governments are expected to follow events closely.
+
+![Volka industries admits bribery failures in deal with seeker prosecutors](/images/gnn/turn-13/06.jpg)
+
+## VOLKA INDUSTRIES ADMITS BRIBERY FAILURES IN DEAL WITH SEEKER PROSECUTORS
+
+Volka Industries, the Seeker-headquartered maker of navigation and port-control systems, has admitted failing to prevent bribery on contracts in two independent systems, Tumber and Chiana. The admission comes as part of a settlement that spares the company a criminal trial.
+
+Under a deferred judgement agreement approved on Sirx Soter this week, Volka will pay a significant financial penalty and cover the full cost of the investigation. In return, the Office of the Witness-General has suspended prosecution for three years, provided the company keeps to the agreement's terms. No individual has been charged, and the agents who handled the payments have not been named publicly.
+
+The case has taken the better part of a decade. In 2588 Volka won a contract to install traffic-control systems at Chiana's orbital port, beating Zeyland-Butani during the tendering process. The work was carried out but heavily delayed and using substandard components, resulting in several minor accidents after which an internal review concluded a year later finding no wrongdoing. Six years on, reports in the Tumber press linked a Volka agent to payments made while the company was bidding for Tumber's landing field and customs infrastructure. A second review, run by outside advocates, led Volka to report itself to the Witness-General, which opened a criminal investigation.
+
+Settlement talks began in 2597 and collapsed the following year, when Volka put forward its 2588 Chiana review as proof that it was at no fault there. Investigators rejected that conclusion and widened their inquiry to Chiana and other independent systems. They rebuilt the agent's movements from Commonwealth port registers, which by Seeker custom meticulously record everyone who passes through, as a matter of pride. Talks resumed only after Volka CEO Gilles Ngongnu replaced the former corporate leadership team.
+
+In a statement, Volka said the conduct "belongs to a company that now no longer exists" and that it had cooperated fully with the authorities on Sirx Soter. Authorities on Tumber and Chiana did not respond to GNN's requests for comment.
+
+The settlement is awkward for the Commonwealth, which has told its independent neighbours that it protects their sovereignty and supports their development. Volka is a critical partner for the Seekers Commonwealth, supplying key sensor suites to the Commonwealth fleet. Now, on Sirx Soter, some are already asking why a company that bribed officials abroad can pay its way out of a trial.
+
+![Sector president tang to face association council](/images/gnn/turn-13/07.jpg)
+
+## SECTOR PRESIDENT TANG TO FACE ASSOCIATION COUNCIL
+
+Madeleine Varn, Planetary Governor of Force Six has called for an emergency session of the S5 Sector Association Council. Experts say Tang is expected to come under intense scrutiny and should expect a leadership challenge.
+
+Terrence Payne, Planetary Governor of Warden colony, spoke out against the Tang Administration’s aggressive posture, saying ‘the Sector President’s actions have threatened peace and stability at home *and* abroad’.
+
+The long awaited meeting of the Association Council was postponed whilst Free Colonies’ leadership dealt with the political and diplomatic fallout of the LGR-Skaro Pact war and the Free Colonies’ strike on Gloriana. With an uneasy peace now established Payne, Varn and the constituent members of the Council have called for a meeting next octant.
+
+![Alarian settlers on skaro petition occupying powers](/images/gnn/turn-13/08.jpg)
+
+## ALARIAN SETTLERS ON SKARO PETITION OCCUPYING POWERS
+
+Alarian settler communities on Skaro have protested against the occupation of the Alarian colony. They have petitioned Unity 5, whose forces now hold the planet, to guarantee their rights and privileges as Alarian imperial subjects. The petition demands self-government for the settler communities and claims the fertile inland valleys of the Aesvarn Highlands as their own.
+
+The settlers arrived under the Imperium's Direct Investment Colonial Kickstart (DICK) programme, which concluded last year with Skaro's formal colonisation as an Alarian colony. Since then settlers have spread across the continent, taking land in the valleys that run through the heart of the Highlands and setting up a small scientific station on Pridestar Mountain, the region's tallest peak. Unconfirmed reports suggest that Proconsul Aurelia Vehl has resurfaced on the planet and is assisting the campaign.
+
+The petition has made little impact beyond Star Empire holochannels so far. The Imperial Broadcast Service has covered it widely, but it has so far drawn little comment elsewhere in the sector.
+
+The Saltkyn, the largest of Skaro's three pre-existing communities who live mainly in settlements along the planet's western coast, have rejected the settlers' claims outright and issued a collective statement on behalf of the coastal communities, objecting to more foreigners arriving and disrupting their way of life.
+
+Saltkyn spokesperson Retin Chenchuang told GNN: "They have no right to be here, we will not accept the permanent settlement of these foreigners. We call on the international community to return Reefa (as they call Skaro) to independent status, and to remove the Alarian settlers." Relations between the settlers and the coastal communities have been poor since the first arrivals, and local sources report that tensions are rising.
+
+![Political situation on riker deteriorates](/images/gnn/turn-13/09.jpg)
+
+## POLITICAL SITUATION ON RIKER DETERIORATES
+
+Radical elements within the Riker Provision Authority (RPA) are understood to have carried out the execution of the downed LGR pilots feared captured in 2601. The political impacts of the news have been swift, with Consul Hooch of the Rikerian Republican Triumvirate (RRT) forswearing the possibility of peace with “these barbaric primitives such as never witnessed before”.
+
+Two years on from the invasion of the Rikerian Empire by Le Grande Republique forces, the successor factions of the former Rikerian Empire, the LGR backed RRT and the RPA, the Rikerian imperial successor authority, continue to vie for dominance over the war torn colony and its central city of Beard. Riker II has suffered significant economic damage and an ongoing population collapse since hostilities began.
+
+Prime Minister Lan Madies of the neighbouring Algeron Republic, a city state centred on city of Imzadi, is rumoured to have absorbed much of the former LGR personnel, military infrastructure and equipment and large portions of Rikerian territory over the past two years. Refugees too have flooded across the Algeronian border from Riker, now held in large poorly resourced and disease ridden camps which experts are now calling a serious humanitarian crisis.
+
+In recent news, despite the ongoing fighting, the Riker Provisional Authority have announced they have made headway on investigating earlier LGR claims of a secret biological weapons laboratory beneath Beard, the destruction of which was the original justification for the LGR invasion, to head off alleged Rikerian bioweapons development.
+
 ## NEWS IN BRIEF
 
 ### PILGRIMS DRAWN TO SKARO'S "LIGHT FROM THE OUTER WORLD"
