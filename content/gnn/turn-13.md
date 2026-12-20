@@ -107,15 +107,19 @@ In a statement, Volka said the conduct "belongs to a company that now no longer 
 
 The settlement is awkward for the Commonwealth, which has told its independent neighbours that it protects their sovereignty and supports their development. Volka is a critical partner for the Seekers Commonwealth, supplying key sensor suites to the Commonwealth fleet. Now, on Sirx Soter, some are already asking why a company that bribed officials abroad can pay its way out of a trial.
 
-![Sector president tang to face association council](/images/gnn/turn-13/07.jpg)
+![Free colonies brace for close elections](/images/gnn/turn-13/07.jpg)
 
-## SECTOR PRESIDENT TANG TO FACE ASSOCIATION COUNCIL
+## FREE COLONIES BRACE FOR CLOSE ELECTIONS
 
-Madeleine Varn, Planetary Governor of Force Six has called for an emergency session of the S5 Sector Association Council. Experts say Tang is expected to come under intense scrutiny and should expect a leadership challenge.
+Polls in the upcoming Governor races across the Free Colonies worlds of Dalek and Ladle signal a tight race in next cycle’s elections.
 
-Terrence Payne, Planetary Governor of Warden colony, spoke out against the Tang Administration’s aggressive posture, saying ‘the Sector President’s actions have threatened peace and stability at home *and* abroad’.
+Worlds across the Association of Free Colonies are at their liberty to nominate, appoint or elect planetary governors, with around 60% of colonies opting to elect their planetary governors in some form. It is common across the Free Colonies and their colonial holdings for groups of democratic-leaning planets to hold planetary elections coinciding with each other, as Dalek and Ladle will do over the next cycle.
 
-The long awaited meeting of the Association Council was postponed whilst Free Colonies’ leadership dealt with the political and diplomatic fallout of the LGR-Skaro Pact war and the Free Colonies’ strike on Gloriana. With an uneasy peace now established Payne, Varn and the constituent members of the Council have called for a meeting next octant.
+Interstellar conflict, policy towards the Skaro Pact, growing piracy and trade policy have all emerged as significant factors in the upcoming elections on the two worlds, with vibrant debates held on live holofeeds between representatives of the opposing party groups.
+
+Meanwhile, Madeleine Varn, Planetary Governor of Force Six has thrown her weight behind the Free Means Free Party competing in elections on Ladle and Dalek, in an unusual case of a foreign member world intervening in the politics of other AFCO sovereign territories. The Free Means Free Party, grown out of the Free Means Free coalition, which held major protests across AFCO colonies in recent years, has called for a “return to the founding principles of the Association”.
+
+Terrence Payne, Planetary Governor of Warden colony, spoke to GNN to welcome the elections and state his intention to work closely with whichever parties and planetary governors find their place at the Association Council table next cycle.
 
 ![Alarian settlers on skaro petition occupying powers](/images/gnn/turn-13/08.jpg)
 
