@@ -149,7 +149,7 @@ Saltkyn spokesperson Retin Chenchuang told GNN: "They have no right to be here, 
 
 ## POLITICAL SITUATION ON RIKER DETERIORATES
 
-Radical elements within the Riker Provision Authority (RPA) are understood to have carried out the execution of the downed LGR pilots feared captured in 2601. The political impacts of the news have been swift, with Consul Hooch of the Rikerian Republican Triumvirate (RRT) forswearing the possibility of peace with “these barbaric primitives such as never witnessed before”.
+Radical elements within the Riker Provision Authority (RPA) are understood to have carried out the execution of the downed LGR pilots feared captured in 2601. The political impacts of the news have been swift, with Consul Hooch of the Rikerian Republican Triumvirate (RRT) forswearing the possibility of peace with “these barbaric primitives such as never witnessed before”. Shortly after Hooch’s statement, GNN learned that a planned RPA-RRT prisoner exchange, the first in the ongoing conflict, has been cancelled.
 
 Two years on from the invasion of the Rikerian Empire by Le Grande Republique forces, the successor factions of the former Rikerian Empire, the LGR backed RRT and the RPA, the Rikerian imperial successor authority, continue to vie for dominance over the war torn colony and its central city of Beard. [Riker II](/map/#E3) has suffered significant economic damage and an ongoing population collapse since hostilities began.
 
