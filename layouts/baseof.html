@@ -26,5 +26,10 @@
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
+  {{- if hugo.IsProduction }}
+  {{- /* GoatCounter visitor counts: https://verseweb.goatcounter.com */}}
+  <script data-goatcounter="https://verseweb.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+  {{- end }}
 </body>
 </html>
