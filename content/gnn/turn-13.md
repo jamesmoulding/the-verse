@@ -121,6 +121,16 @@ Meanwhile, Madeleine Varn, Planetary Governor of Force Six has thrown her weight
 
 Terrence Payne, Planetary Governor of Warden colony, spoke to GNN to welcome the elections and state his intention to work closely with whichever parties and planetary governors find their place at the Association Council table next cycle.
 
+![Major firm collapses under war insurance claims](/images/gnn/turn-13/10.jpg)
+
+## MAJOR FIRM COLLAPSES UNDER WAR INSURANCE CLAIMS
+
+Kinnaird & Rusk, one of the oldest trading houses on New Edinburgh, has ceased trading after claims on its wartime shipping insurance outran its ability to pay them. During the fighting the house underwrote war-risk cover for a large share of Proximan and interstellar merchant traffic moving through contested space - a risky business, to be sure. For a time the premiums made it one of the most profitable firms in the Republic's financial district on New Edinburgh. Those policies are now being called in with claims for ships lost or impounded, cargoes stranded by blockades and freighters hit by pirates now arriving in quick succession. Experts have suggested sector-wide recession and ongoing UTF tensions have acted to reduce trade volumes and cut trade income the firm relied on.
+
+Proximan state financial regulators have frozen the firm’s remaining assets and appointed administrators but have not yet detailed how much of its liabilities can be met. Those hit hardest are the independent ship masters and small freight operators who bought cover from Kinnaird & Rusk because larger corporate insurers would not take them on through the recent conflict. Many of them now find themselves uninsured. Some are holding their ships at the New Edinburgh Trade Port until they can find new cover. Other underwriters have already raised their premiums or stopped offering war-risk cover, with premiums remaining high on the continued piracy risk and elevated diplomatic tensions.
+
+The collapse has started a row over holonmedia whether the Republic should step in to support the ailing company. Supporters of a rescue argue that New Edinburgh's standing as the Republic's financial centre in Sector 005 is at stake, and that letting the house fail will push shipping costs up across the sector and further reinforce and prolong a wider economic recovery. Opponents say the public should not pay for a private firm's risky bet. Stay tuned for more.
+
 ![Alarian settlers on skaro petition occupying powers](/images/gnn/turn-13/08.jpg)
 
 ## ALARIAN SETTLERS ON SKARO PETITION OCCUPYING POWERS
@@ -146,6 +156,36 @@ Two years on from the invasion of the Rikerian Empire by Le Grande Republique fo
 Prime Minister Lan Madies of the neighbouring Algeron Republic, a city state centred on city of Imzadi, is rumoured to have absorbed much of the former LGR personnel, military infrastructure and equipment and large portions of Rikerian territory over the past two years. Refugees too have flooded across the Algeronian border from Riker, now held in large poorly resourced and disease ridden camps which experts are now calling a serious humanitarian crisis.
 
 In recent news, despite the ongoing fighting, the Riker Provisional Authority have announced they have made headway on investigating earlier LGR claims of a secret biological weapons laboratory beneath Beard, the destruction of which was the original justification for the LGR invasion, to head off alleged Rikerian bioweapons development.
+
+![Gang violence breaks out on hades iv](/images/gnn/turn-13/11.jpg)
+
+## GANG VIOLENCE BREAKS OUT ON HADES IV
+
+Syndicate violence returns to Cerean space as rival groups fight for control of the docks. Rival criminal syndicates are fighting across the cargo districts of Hades IV, the Cerean Planetary Alliance's main mining world and the headquarters of its Livingstone Mining & Trade Federation. Residents near the port report running street gun battles in the vast warehouse district, with several freight depots and equipment stores catching ablaze and bodies left in public places. The Alliance has not released casualty figures from the recent fighting. Local security forces have placed the affected districts under curfew order, with units of the CPA Bureau of Trans-System Crime and Intelligence deployed alongside local security forces.
+
+Bureau Commander Halvard Skeel said the fighting was "a contest between criminals for control of illegal trade" and posed no threat to legitimate commerce or to the activity of the Trade Federation. Skeel was unable to comment on the groups involved or how they had become established on Hades IV.
+
+This is the worst syndicate violence in Cerean space since the unrest of Grimes Well two staryears ago. There, criminal syndicates grew powerful enough to threaten the colony's stability, and the trouble appeared to end in the assassination of Planetary Governor Preen as the final straw, with the Alliance responding with a major crackdown on the responsible groups and gangs. Observers of Cerean affairs note that as a major centre of CPA economic activity, Grimes Well groups were widely considered to undertake business well beyond that colony. Some are now asking whether the purge broke them up or simply acted to move them on elsewhere.
+
+The fighting on Hades IV follows a year in which organised crime has seen a marked increase across Cerean space. GNN’s Special Investigations Team analysed court notices published on Hades IV, Grimes Well and New Devon, with documents showing a sharp rise over the past year in prosecutions for smuggling, extortion and violence between armed crews within Cerean space. While experts on the Cerean underworld suggest the old families that have long controlled it are still in charge, recent fighting could also be the result of new groups and factions moving in on their long held turf. CPA officials were unavailable for comment.
+
+![Colonies struck in pirate raids](/images/gnn/turn-13/12.jpg)
+
+## COLONIES STRUCK IN PIRATE RAIDS
+
+Barren Red was struck in a significant pirate raid this cycle, with freighters and traders interdicted in the systems of Snog, Hellebore and Neo Sendai. Asteroid miners in the Barred Red system were forced to seek the safety of the colonial orbital this cycle as raiders boarded the primary mining station and looted key equipment and cargoes. The colonies of Snog, Hellebore and Neo Sendai were also struck, with freight haulers surrendering cargo, datacores and valuables to the raiding groups.
+
+No information on the identities of the raiding groups has been ascertained or released by the affected colonial authorities. Piracy expert Professor Y’ah Mee-Hartese commented on the reports, suggesting that the deteriorating security situation compounded by worsening economic conditions across the sector has created a ‘breeding ground’ for small opportunistic pirate groups, with growing evidence for the development of new larger pirate factions.
+
+![Passenger liner overdue at nob](/images/gnn/turn-13/13.jpg)
+
+## PASSENGER LINER OVERDUE AT NOB
+
+The passenger liner *Carrick Star* has failed to arrive at Nob, and the colony's authorities fear it has been lost or taken, GNN can report. The starship was on its regular run from New Edinburgh, carrying contract miners, their families and other passengers bound for the colony. The vessel should have reached the edge of the Nob system several days ago, however the ship has not arrived and has now been missing for several weeks. The operator, Serenity Star Lines, says it has had no contact with the ship since it left New Edinburgh's M25 limit, shortly after briefly making passing contact with the PFRN patrol ship *Huddersfield* and translated into hyperspace.
+
+Experts suggest the most likely possibility is that of a hyperspace malfunction - which, though rare on established mapped hyperspace routes, do happen, and ships that come out of hyperspace in the wrong place may take weeks of exploratory jumps to re-establish contact. Another outside possibility suggested by officials at Serenity Star Lines, could be that the ship has been seized and was unable to make contact upon its arrival at Nob, and is still out there, somewhere beyond the Nob M25 limit. Nob Colonial Board Chair Eamon Teague highlighting the limited resources of the colony, said the colony had "no way of knowing what happens out there until a ship reaches us”, and that pirates who wanted hostages rather than cargo would know that. No ransom demand has been received.
+
+The loss is significant for a small colony of around a hundred thousand people. The passenger list includes workers from most of Nob's mining settlements in the system's asteroid belt. The Colonial Board has asked neighbouring powers and passing ship masters to search the approaches to the system, because it cannot pay for a search of its own. Ship masters who work the Nob run say that until the *Carrick Star* is found, they will wait at New Edinburgh and other departure locations for travel in convoy rather than make the crossing alone.
 
 ## NEWS IN BRIEF
 
