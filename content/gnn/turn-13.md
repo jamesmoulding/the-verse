@@ -95,7 +95,7 @@ SILK authorities declined to say whether the incident is connected to last year'
 
 ## VOLKA INDUSTRIES ADMITS BRIBERY FAILURES IN DEAL WITH SEEKER PROSECUTORS
 
-Volka Industries, the Seeker-headquartered maker of navigation and port-control systems, has admitted failing to prevent bribery on contracts in two independent systems, [Tumber](/map/#F15) and [Chiana](/map/#B16). The admission comes as part of a settlement that spares the company a criminal trial.
+Volka Industries, the Seeker-headquartered fabricator of navigation and port-control systems, has admitted failing to prevent bribery on contracts in two independent systems, [Tumber](/map/#F15) and [Chiana](/map/#B16). The admission comes as part of a settlement that spares the company a criminal trial.
 
 Under a deferred judgement agreement approved on [Sirx Soter](/map/#E14) this week, Volka will pay a significant financial penalty and cover the full cost of the investigation. In return, the Office of the Witness-General has suspended prosecution for three years, provided the company keeps to the agreement's terms. No individual has been charged, and the agents who handled the payments have not been named publicly.
 
@@ -103,9 +103,9 @@ The case has taken the better part of a decade. In 2588 Volka won a contract to 
 
 Settlement talks began in 2597 and collapsed the following year, when Volka put forward its 2588 Chiana review as proof that it was at no fault there. Investigators rejected that conclusion and widened their inquiry to Chiana and other independent systems. They rebuilt the agent's movements from Commonwealth port registers, which by Seeker custom meticulously record everyone who passes through, as a matter of pride. Talks resumed only after Volka CEO Gilles Ngongnu replaced the former corporate leadership team.
 
-In a statement, Volka said the conduct "belongs to a company that now no longer exists" and that it had cooperated fully with the authorities on Sirx Soter. Authorities on Tumber and Chiana did not respond to GNN's requests for comment.
+In a statement, Volka said the conduct "belongs to a company that now no longer exists and we look forward to turning the page towards a brighter future" - and that it had cooperated fully with the authorities on Sirx Soter. Authorities on Tumber and Chiana did not respond to GNN's requests for comment.
 
-The settlement is awkward for the Commonwealth, which has told its independent neighbours that it protects their sovereignty and supports their development. Volka is a critical partner for the Seekers Commonwealth, supplying key sensor suites to the Commonwealth fleet. Now, on Sirx Soter, some are already asking why a company that bribed officials abroad can pay its way out of a trial.
+Commentators note the lengthy legal battle has been awkward for the Commonwealth, which has told its independent neighbours that it works to protect their sovereignty and support their development. Volka is a critical partner for the Seekers Commonwealth, supplying key sensor suites to the Commonwealth fleet. Now, on Sirx Soter, some are already asking why a company that bribed officials abroad can pay its way out of a trial.
 
 ![Free colonies brace for close elections](/images/gnn/turn-13/07.jpg)
 
