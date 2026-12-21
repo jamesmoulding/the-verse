@@ -31,7 +31,7 @@ Hundreds of thousands of the faithful have turned to the Book of G'Kar and the t
 
 "Our people have given their lives in service because they trusted that death was not the end," said Geshe Kenpo, Coordinator of the Sangha Circle. "If that trust is broken, we must be honest about the implications, and we must stay together."
 
-Donations are pouring in, in the hope that one day soon, this crisis and widespread glitch in the VC’s staggering technological accomplishment can be reversed.
+Donations are pouring in, in the hope that one day soon, this crisis and widespread glitch in the VC’s staggering technological accomplishment can be reversed. Rumours have also circulated that the VC lost contact with their fleet over [Skaro](/map/#H6) for a number of days, though we cannot corroborate these claims.
 
 GNN political commentator Bruno Gramaldo said the crisis went beyond a technical failure. "Continuity is the foundation of VC society. It is why VC citizens volunteer for dangerous work, why they serve, why they accept sacrifice, it is a core aspect of their spirituality" he said. "Earlier this year the Festival of Openness was already asking whether the war had cost too much. Now the question is whether the promise itself even exists. VC's neighbours will be watching closely, and some will see an opportunity."
 
