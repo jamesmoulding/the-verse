@@ -48,6 +48,21 @@ story's headline, e.g. `![Proxima fleet over Felgor](/images/gnn/turn-12/01.jpg)
 around 1200 pixels wide (JPEG) so pages stay quick on phones. The GNN masthead is added to every
 bulletin automatically.
 
+### Video and audio
+
+Put the files under `static/video/` and `static/audio/`, e.g. `static/video/gnn/turn-13/`, and
+embed them with a shortcode on a line of its own:
+
+```
+{{< loopvideo src="/video/gnn/turn-13/clip.mp4" poster="/images/gnn/turn-13/01.jpg" alt="Short description" >}}
+{{< audioplayer src="/audio/gnn/turn-13-holocast.m4a" title="Holocast" caption="Shown under the player." >}}
+```
+
+`loopvideo` plays a short silent clip on a loop; `poster` is the still shown while it loads.
+`audioplayer` shows the browser's audio controls with a Download link. It can also take
+`drive="FILE_ID"`, a Google Drive file shared as "Anyone with the link": Drive's own player is
+shown until the `src` file has been added to the site.
+
 Commit and push. The site updates in about a minute; progress shows under the repository's
 **Actions** tab.
 
@@ -76,6 +91,7 @@ Open it in a spreadsheet, edit, save as CSV and push. Columns:
 | `grade`, `sv` | Colony status code and Support Value |
 | `population_m` | Population in millions (`0.05` = 50,000) |
 | `planets`, `belts`, `m25_au` | Planets, asteroid belts, M25 limit in AU |
+| `mp` | Movement points to enter the system: 1, 2 or 5 (Deep Gravity Well). Used by the map's distance tools |
 | `founder` | Founding corporation code, named in `data/founders.yaml` |
 | `planet_type` | Close-up look: temperate, ocean, archipelago, storm-ocean, ocean-rocky, arid, desert, savannah, jungle, forest, alpine, ice, tundra, volcanic, toxic, barren, scorched, industrial or bionid. Parliament also shows the 3D Unity 5 station |
 | `star_type` | Star colour and size: B, F, G, K or M. Illustrative, not canon |
@@ -98,13 +114,20 @@ that players are allowed to know.
 `assets/map/units.csv` holds one row per unit per turn. Columns: `turn`, `faction` (a code from
 `data/map_factions.yaml`, including NPCs such as CASI, NSSF and BIONID), `name`, `category`
 (`space`, `ground` or `bionid`), `unit_class`, `system` (system name or hex code), `status`,
-`silent`, `public`.
+`silent`, `public`, `condition`.
 
 A unit appears only if `public` is `yes`, `silent` is `no` and `status` is `based`. Units in
 hyperspace (`transit`), under `repair`, under `construction` or with an `unknown` location stay
 hidden. The map shows each unit's name, class and faction, never its strength, doctrine, ROE or
 TEL. Keep one row per turn for each unit: the **Movement** button draws its moves between turns.
 Pirates are not entered.
+
+`condition` is usually blank. `Mothballed` (set when a faction sheet's location reads
+"mothballed") is shown in brackets after the unit's name on the map and the faction page.
+
+The map and faction pages show each faction's units at that faction's own latest turn in
+`units.csv`, so a faction whose turn is not yet resolved keeps its last published positions
+and the map notes it ("VC as at Turn 11").
 
 ## Distance tools on the map
 
@@ -149,7 +172,9 @@ the map's "In the GNN" list decides which stories count for each system.
 
 Pages are listed in `weight` order, lowest first; History of the Verse is `weight: 1`. Add `toc: true` to a page's header for a contents bar. Add
 `gnn_mentions: ["Unity 5"]` to list every GNN story whose headline or text mentions those
-words (the Unity 5 and Skaro Pact pages work this way). Images with a caption are written
+words (the Unity 5 and Skaro Pact pages work this way). Add `faction: skc` (a faction page's
+file name without `.md`) to list the page under **Further reading** on that faction's page, as
+the Seekers Ethos and UTF Corporate Interests pages do. Images with a caption are written
 `![short description](/images/library/name.jpg "Caption text")`.
 
 ## Previewing on your Mac
@@ -158,7 +183,7 @@ words (the Unity 5 and Skaro Pact pages work this way). Images with a caption ar
 hugo server
 ```
 
-Then open http://localhost:1313/the-verse/ . Stop it with Ctrl+C.
+Then open http://localhost:1313/ . Stop it with Ctrl+C.
 
 ## Search engines
 
@@ -173,10 +198,3 @@ repository's **Settings → Pages → Custom domain**, and GoDaddy's DNS holds f
 The workflow takes the address from the Pages settings, so changing domain needs no code change,
 but the QR code in `static/images/qr/` encodes the address and must be regenerated. Old
 `jamesmoulding.github.io/the-verse/` links redirect to the domain automatically.
-
-The map and faction pages show each faction's units at that faction's own latest turn in
-`units.csv`, so a faction whose turn is not yet resolved keeps its last published positions
-and the map notes it ("VC as at Turn 11").
-
-`units.csv` has a `condition` column. `Mothballed` (set when a faction sheet's location reads
-"mothballed") is shown in brackets after the unit's name on the map and the faction page.
